@@ -3,10 +3,10 @@ channel.md
 keys/*
 !keys/README.md
 .env
-videos/
-results/
-topics/
-library/
+/videos/
+/results/
+/topics/
+/library/
 music/*
 !music/licenses.txt
 tools/fonts/
