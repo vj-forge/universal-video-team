@@ -1,0 +1,52 @@
+[
+ {
+  "scene": "c001",
+  "beat": "hook",
+  "narration": "",
+  "media_type": "animation",
+  "visual": "A cube of ice drops into the water and comes back up",
+  "action": "cubes fall, sink and float",
+  "mood": "playful",
+  "seconds": 4
+ },
+ {
+  "scene": "c002",
+  "beat": "reason",
+  "narration": "",
+  "media_type": "animation",
+  "visual": "Molecules go from a crowd to hexagons",
+  "action": "they freeze in place, apart",
+  "mood": "playful",
+  "seconds": 4.6
+ },
+ {
+  "scene": "c003",
+  "beat": "size",
+  "narration": "",
+  "media_type": "animation",
+  "visual": "The same water grows 9 percent",
+  "action": "a block grows past the line",
+  "mood": "playful",
+  "seconds": 3.4
+ },
+ {
+  "scene": "c004",
+  "beat": "scale",
+  "narration": "",
+  "media_type": "animation",
+  "visual": "An iceberg above and below the water",
+  "action": "two measures appear",
+  "mood": "playful",
+  "seconds": 4
+ },
+ {
+  "scene": "c005",
+  "beat": "close",
+  "narration": "",
+  "media_type": "animation",
+  "visual": "A lake frozen on top, fish below",
+  "action": "ice closes, fish swim",
+  "mood": "playful",
+  "seconds": 4
+ }
+]

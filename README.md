@@ -4,6 +4,10 @@ A team of 10 AI agents for [Claude Code](https://code.claude.com/docs) that take
 
 You approve the title, the script and the look. Nothing is published without you.
 
+![Excerpts of a video about why ice floats: ice cubes, molecules, an iceberg and a frozen lake](docs/demo.webp)
+
+*Excerpts of [`examples/why_ice_floats`](examples/why_ice_floats/scenes.js). Every frame is drawn by code, without a key or a paid service.*
+
 ## Kinds of video
 | Format | For | Shape |
 |---|---|---|
@@ -34,9 +38,10 @@ pip install -r requirements.txt
 python tools/check_setup.py
 ```
 
-Test without any key (makes a 29-second video in `videos/`):
+Test without any key (makes the video above, 20 seconds, in `videos/`):
 ```
 python tools/demo.py
+python tools/demo.py --aspect 9:16
 ```
 
 Then open this folder in Claude Code:

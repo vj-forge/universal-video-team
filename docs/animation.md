@@ -33,7 +33,7 @@ S('c001',
 | Objects | `person`, `clock`, `calendar`, `bulb`, `glow` |
 | Basic shapes | `box`, `circle`, `poly`, `at`, `withAlpha` |
 
-The comments of `engine.js` explain each argument, and `examples/demo/scenes.js` uses many of them. Anything the canvas can do also works, through `g`.
+The comments of `engine.js` explain each argument, and `examples/demo/scenes.js` uses many of them. Anything the canvas can do also works, through `g`: `examples/why_ice_floats/scenes.js` draws its own water, molecules, iceberg and fish.
 
 ## Colors
 `COLOR.background`, `primary`, `secondary`, `accent`, `text` come from `channel.md`. There are also `panel`, `muted`, `good`, `bad`, `white` and `black`. Your own colors must be `#rrggbb`.
