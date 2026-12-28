@@ -1,0 +1,62 @@
+[
+ {
+  "scene": "c001",
+  "beat": "hook",
+  "narration": "",
+  "media_type": "animation",
+  "visual": "A question grows on the screen",
+  "action": "the number lands, then turns into a question",
+  "mood": "upbeat",
+  "seconds": 4
+ },
+ {
+  "scene": "c002",
+  "beat": "chart",
+  "narration": "",
+  "media_type": "animation",
+  "visual": "Bars grow and compare",
+  "action": "bars grow one after the other",
+  "mood": "upbeat",
+  "seconds": 5
+ },
+ {
+  "scene": "c003",
+  "beat": "time",
+  "narration": "",
+  "media_type": "animation",
+  "visual": "A timeline fills in",
+  "action": "points enter from left to right",
+  "mood": "upbeat",
+  "seconds": 5
+ },
+ {
+  "scene": "c004",
+  "beat": "duel",
+  "narration": "",
+  "media_type": "animation",
+  "visual": "Two options face to face",
+  "action": "cards enter, the winner stays lit",
+  "mood": "upbeat",
+  "seconds": 5
+ },
+ {
+  "scene": "c005",
+  "beat": "data",
+  "narration": "",
+  "media_type": "animation",
+  "visual": "A line rises",
+  "action": "the line draws itself",
+  "mood": "upbeat",
+  "seconds": 5
+ },
+ {
+  "scene": "c006",
+  "beat": "close",
+  "narration": "",
+  "media_type": "animation",
+  "visual": "One team, any video",
+  "action": "the words gather around the center",
+  "mood": "upbeat",
+  "seconds": 5
+ }
+]

@@ -1,0 +1,15 @@
+# private or heavy: never goes to the repository
+channel.md
+keys/*
+!keys/README.md
+.env
+videos/
+results/
+topics/
+library/
+music/*
+!music/licenses.txt
+tools/fonts/
+.claude/settings.local.json
+__pycache__/
+*.pyc
